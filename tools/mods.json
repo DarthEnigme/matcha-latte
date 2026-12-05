@@ -558,6 +558,12 @@
 "create_connected-1.3.3-mc1.21.1.jar"
 ],
 [
+"create_engines",
+"Create: Engine Engineer",
+"2.7.1",
+"create_engines-2.7.1-1.21.1.jar"
+],
+[
 "create_jetpack",
 "Create Jetpack",
 "5.2.1",
@@ -724,6 +730,12 @@
 "Ferrite Core",
 "7.0.3",
 "ferritecore-7.0.3-neoforge.jar"
+],
+[
+"freecam",
+"Freecam",
+"1.3.0+mc1.21",
+"freecam-neoforge-1.3.0+mc1.21.jar"
 ],
 [
 "fruitsdelight",
@@ -1174,6 +1186,12 @@
 "Titanium",
 "${file.jarVersion}",
 "titanium-1.21-4.0.56.jar"
+],
+[
+"torchmaster",
+"Torchmaster",
+"21.1.13",
+"torchmaster-neoforge-1.21.1-21.1.13.jar"
 ],
 [
 "twilightforest",

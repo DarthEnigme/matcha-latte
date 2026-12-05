@@ -5,7 +5,7 @@ LIBS=set("epherolib creativecore octolib placebo searchables terrablender yungsa
 C={}
 def put(cat,ids):
     for i in ids.split(): C[i]=cat
-put("Create and addons","create createaddition create_new_age create_sa create_connected create_enchantment_industry create_jetpack createoreexcavation create_mechanical_spawner create_confectionery create_dragons_plus createcobblestone createdeco createcasing copycats create_ultimate_factory createendertransmission createnuclear createrailwaysnavigator createaddoncompatibility createappliedkinetics powergrid tfmg interiors cccbridge")
+put("Create and addons","create createaddition create_new_age create_sa create_connected create_enchantment_industry create_jetpack createoreexcavation create_mechanical_spawner create_confectionery create_dragons_plus createcobblestone createdeco createcasing copycats create_ultimate_factory createendertransmission createnuclear createrailwaysnavigator createaddoncompatibility createappliedkinetics powergrid tfmg interiors cccbridge create_engines")
 put("Tech and energy","mekanism mekanismadditions mekanismgenerators mekanismtools evolvedmekanism oritech modern_industrialization powah fluxnetworks pipez justdirethings jdttimeaccelerators computercraft advancedperipherals")
 put("Applied Energistics 2 and addons","ae2 expandedae advanced_ae appflux merequester megacells ae2wtlib ae2ct")
 put("Loot, gear and RPG","apotheosis apothic_attributes apothic_enchanting apothic_spawners artifacts relics morerelics reliquified_twilight_forest enigmaticlegacyplus silentgear advancednetherite bhc cloudboots paraglider colorfulhearts solcarrot explorerscompass naturescompass lootr gravestone gravestonecurioscompat")
@@ -13,7 +13,7 @@ put("Dimensions and exploration","twilightforest aether undergarden deeperdarker
 put("Food and farming","farmersdelight croptopia croptopiadelight farmers_croptopia brewinandchewin endersdelight fruitsdelight minersdelight mynethersdelight cookingforblockheads productivebees starcatcher")
 put("Storage","sophisticatedbackpacks sophisticatedstorage functionalstorage")
 put("Decoration and cosmetics","chipped framedblocks handcrafted another_furniture immersive_furniture mcwbridges mcwdoors mcwlights mcwfences mcwwindows mcwpaintings mcwroofs mcwtrpdoors supplementaries amendments architects_palette decorative_blocks comforts connectiblechains fairylights domum_ornamentum xtonesreworked simplehats cosmeticarmorreworkedforked")
-put("QoL and performance","jei jade jadeaddons journeymap appleskin mousetweaks controlling ok_zoomer fastsuite dynamic_fps sodium sodium_extra iris lithium ferritecore modernfix entityculling immediatelyfast noisium scalablelux c2me almostunified ftbchunks ftbteams kubejs constructionwand ftbquests ftbxmodcompat inventoryessentials")
+put("QoL and performance","jei jade jadeaddons journeymap appleskin mousetweaks controlling ok_zoomer fastsuite dynamic_fps sodium sodium_extra iris lithium ferritecore modernfix entityculling immediatelyfast noisium scalablelux c2me almostunified ftbchunks ftbteams kubejs constructionwand ftbquests ftbxmodcompat inventoryessentials torchmaster freecam")
 def ver(r):
     v=r[2]
     if "${" in v or v=="?":

@@ -1,6 +1,9 @@
 [
   {"version":1},
+  {"ingredient":{"id":"oritech:duratium_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"mekanism:atomic_disassembler","components":"{\"mekanism:energy\":{energy_containers:[L;1000000L]}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"explorerscompass:explorerscompass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturescompass:naturescompass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create:crushed_raw_uranium"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"cloudboots:golden_feather"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"cloudboots:iron_cloud_boots"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -10,8 +13,6 @@
   {"ingredient":{"id":"mekanism:free_runners_armored"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:compass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"aether:victory_medal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"naturescompass:naturescompass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"explorerscompass:explorerscompass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create_sa:andesite_jetpack_chestplate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:jetpack"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"mekanism:jetpack_armored"},"type":"item_stack","bookmarkType":"INGREDIENT"},

@@ -138,21 +138,21 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:glow_squid": true
 			"mekanismadditions:baby_skeleton": true
-			"mekanismadditions:baby_creeper": true
-			"minecraft:sheep": true
+			"minecraft:spider": true
+			"minecraft:cow": true
 			"artifacts:mimic": true
+			"eternal_starlight:the_gatekeeper": true
+			"minecraft:enderman": true
+			"minecraft:bat": true
+			"mekanismadditions:baby_creeper": true
+			"minecraft:zombie": true
 			"minecraft:pig": true
+			"minecraft:glow_squid": true
+			"minecraft:sheep": true
 			"minecraft:skeleton": true
 			"minecraft:creeper": true
 			"minecraft:drowned": true
-			"minecraft:enderman": true
-			"minecraft:zombie": true
-			"minecraft:cow": true
-			"minecraft:bat": true
-			"minecraft:spider": true
-			"eternal_starlight:the_gatekeeper": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)

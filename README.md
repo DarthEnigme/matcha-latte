@@ -12,7 +12,7 @@ Matcha Latte is built around Create's machines and contraptions, with Mekanism, 
 |---|---|
 | Minecraft | 1.21.1 |
 | Loader | NeoForge 21.1.266 |
-| Mods | 157 mods + 45 libraries (202 jars) |
+| Mods | 160 mods + 45 libraries (205 jars) |
 | Launcher | Prism Launcher (`.mrpack` import) |
 | Java | 21 |
 | Memory | 8 GB for the game, 12 to 16 GB of RAM in the machine |
@@ -20,7 +20,7 @@ Matcha Latte is built around Create's machines and contraptions, with Mekanism, 
 ## Install
 
 1. Download `Matcha-Latte-1.21.1.mrpack` from the [latest release](../../releases/latest).
-2. In [Prism Launcher](https://prismlauncher.org): **Add Instance → Import**, and pick the file. Prism downloads 190 mods from Modrinth. The 12 mods that are only on CurseForge come inside the file.
+2. In [Prism Launcher](https://prismlauncher.org): **Add Instance → Import**, and pick the file. Prism downloads 192 mods from Modrinth. The 13 mods that are not on Modrinth come inside the file.
 3. Set memory and Java arguments as described in [`java-settings.md`](java-settings.md): 8192 MB minimum and maximum, plus the G1GC arguments. The `.mrpack` cannot carry these.
 4. Optional, in game: render distance 12, simulation distance 8, entity distance 75%. The pack was tuned with these.
 
@@ -33,7 +33,7 @@ The first start takes about a minute to reach the main menu.
 
 ## What's inside
 
-**Create and addons.** The heart of the pack. Create plus Crafts & Additions, New Age, Connected, Enchantment Industry, Copycats+, Deco, Encased, Ore Excavation, Ultimate Factory, Ender Transmission, Nuclear, Power Grid, The Factory Must Grow, Applied Kinetics, Railways Navigator, Create Jetpack and more.
+**Create and addons.** The heart of the pack. Create plus Crafts & Additions, New Age, Connected, Enchantment Industry, Copycats+, Deco, Encased, Ore Excavation, Ultimate Factory, Ender Transmission, Engine Engineer, Nuclear, Power Grid, The Factory Must Grow, Applied Kinetics, Railways Navigator, Create Jetpack and more.
 
 **Tech.** Mekanism (with Generators, Tools, Additions and Evolved Mekanism), Oritech, Modern Industrialization, Powah, Flux Networks, Pipez and Just Dire Things. ComputerCraft (CC: Tweaked, Advanced Peripherals) with a bridge to Create.
 
@@ -47,7 +47,7 @@ The first start takes about a minute to reach the main menu.
 
 **Decoration.** Chipped, Macaw's mods, Supplementaries, Handcrafted, Another Furniture, Immersive Furniture, Framed Blocks, Domum Ornamentum and others.
 
-**Quality of life.** JEI, Jade, JourneyMap, AppleSkin, Inventory Essentials, Mouse Tweaks, Construction Wands, FTB Chunks (claim and force-load chunks) and FTB Quests.
+**Quality of life.** JEI, Jade, JourneyMap, AppleSkin, Inventory Essentials, Mouse Tweaks, Construction Wands, Torchmaster (lamps that stop mob spawns in an area), Freecam, FTB Chunks (claim and force-load chunks) and FTB Quests.
 
 **Performance.** Sodium, Iris (bring your own shader pack), Lithium, FerriteCore, ModernFix, ImmediatelyFast, Entity Culling, Noisium, ScalableLux and C2ME.
 
@@ -87,7 +87,7 @@ Press `O` to open it. It is a guide to the pack rather than a progression line: 
 |---|---|
 | `Matcha-Latte-1.21.1.mrpack` | The pack (also attached to each release) |
 | `java-settings.md` | Memory and Java arguments |
-| `pack/` | The instance's `mods` (all 202 jars), `config`, `defaultconfigs` and `kubejs` folders and `mmc-pack.json`. Copy these into a Prism instance's `minecraft` folder as an alternative to the `.mrpack`. The KubeJS scripts with the recipe and loot changes are in `pack/kubejs/server_scripts/` |
+| `pack/` | The instance's `mods` (all 205 jars), `config`, `defaultconfigs` and `kubejs` folders and `mmc-pack.json`. Copy these into a Prism instance's `minecraft` folder as an alternative to the `.mrpack`. The KubeJS scripts with the recipe and loot changes are in `pack/kubejs/server_scripts/` |
 | `tools/` | Python scripts that build the `.mrpack`, the mod list and the quest book from a Prism instance (see [`tools/README.md`](tools/README.md)) |
 
 The `.mrpack` is the easier install: it downloads most jars from Modrinth instead of using the copies in `pack/mods`.
