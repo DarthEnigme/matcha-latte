@@ -61,12 +61,35 @@ Some changes are made on purpose, to keep progression meaningful:
 - **Fewer easy jetpacks.** Mekanism, Oritech and Modern Industrialization jetpacks (and the MekaSuit jetpack module) have no recipes. Create Jetpack and other flight options still work.
 - **Harder structure finders.** Explorer's Compass and Nature's Compass need a Recovery Compass plus materials from Create, the Twilight Forest and the Aether, so you earn them mid-game.
 - **A late-game Atomic Disassembler.** Its recipe now needs materials from Mekanism, Evolved Mekanism, Create, Oritech and Modern Industrialization.
-- **More accessory slots.** 6 ring slots, and 4 each for necklace, charm, belt, back, hands, bracelet and curio.
+- **More accessory slots.** 8 ring slots, 6 each for necklace, charm, belt, back, hands, bracelet and curio, and 3 each for head and spellstone.
+- **Several spellstones at once.** You can wear up to 3 Enigmatic Legacy spellstones, as long as they are different ones.
+- **Stronger, longer-lived relics.** Relics, More Relics and Reliquified Twilight Forest relics with a max level of 3 or more go twice as high (for example 10 to 20). More Relics relics cannot be worn twice.
+- **Higher enchantment caps.** Every enchantment with more than one level can reach level 15 through Apotheosis enchanting. Loot levels are unchanged.
+- **Cheaper Apotheosis augmenting.** Upgrading an affix costs 100 levels (was 225), rerolling 60 (was 175). Invading bosses come less often (cooldown 6000 ticks, was 3600).
+- **More hearts to earn.** Spice of Life: Carrot Edition has 10 food milestones (5, 10, 20, 35, 50, 70, 95, 120, 150 and 200 unique foods), heart canisters stack to 32, and Paraglider allows 40 Heart Containers and 20 Stamina Vessels. Architect's Palette withered bones count as wither bones.
+- **Cheap waystones.** A warp costs at most 1 experience level, and the inventory button cooldown is 60 seconds.
+- **Better Silent Gear grading and salvaging.** The material grader centers on grade B, and salvaging loses at most 25% of parts.
+- **Bigger Torchmaster range.** The Mega Torch and Dread Lamp cover 128 blocks in each direction.
 - **Loot in BetterEnd's crashed ships.** Their chests use End City treasure loot.
 - **Bigger claims.** FTB Chunks allows 999 claimed and 512 force-loaded chunks per player.
 - **Quieter Mekanism Additions.** Its baby mob variants do not spawn.
 - **Create Nuclear radiation is off.**
-- **Unified ores.** Almost Unified merges duplicate ores and ingots (priority: Minecraft, Create, Mekanism, Modern Industrialization, Oritech, TFMG).
+- **Unified ores.** Almost Unified merges duplicate ores and ingots (priority: Minecraft, Create, Mekanism, Modern Industrialization, Oritech, TFMG), in recipes, world generation and loot. Ores in Deeper and Darker and Undergarden stones keep their own look.
+
+## What changed in 1.0.3
+
+A balance update. No mods were added or removed.
+
+- Accessory slots raised again (rings 8, other slots 6) and 3 head and 3 spellstone slots added. Several different spellstones can be worn together.
+- Relic max levels doubled. More Relics relics cannot be worn twice.
+- Enchantment max levels raised to 15. Apotheosis augmenting is cheaper and invading bosses are rarer.
+- More health to earn: 10 food milestones, heart canisters stack to 32, more Heart Containers and Stamina Vessels in Paraglider.
+- Waystone warps cost at most 1 level. Shorter inventory-button cooldown.
+- Silent Gear grades better and salvaging loses fewer parts.
+- Torchmaster Mega Torch and Dread Lamp range doubled to 128.
+- Almost Unified now also unifies world generation and loot.
+
+**Updating an existing install.** Import the new `.mrpack`, or copy the changed files from `pack/config` and `pack/kubejs`. Existing worlds keep working. Ores already generated in your world are not unified, and chunks generated from now on are. If you join a server that runs 1.0.3, your client needs at least the new heart canister, relic and Torchmaster configs.
 
 ## The quest book
 

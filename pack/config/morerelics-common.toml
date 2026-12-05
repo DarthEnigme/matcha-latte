@@ -8,7 +8,7 @@
 	#Some relics (e.g. Made in Heaven, Gravitum Gloves) are hardcoded to be that way due to interactions, bugs and cannot be changed.
 	#This config only works with More Relics relics.
 	#Format Example:["morerelics:guts_orb","morerelics:mass_gauntlet"]
-	blockWearingCopies = []
+	blockWearingCopies = ["morerelics:axolotl_cream", "morerelics:biojoint", "morerelics:bionic_eye", "morerelics:converging_orb", "morerelics:crown_of_the_legend", "morerelics:depleted_spool", "morerelics:eject_button", "morerelics:epoch_apple", "morerelics:gravitum_glove", "morerelics:gravitum_strider", "morerelics:guts_orb", "morerelics:king_crimson", "morerelics:made_in_heaven", "morerelics:mass_gauntlet", "morerelics:moodworm", "morerelics:opal_necklace", "morerelics:runic_plate", "morerelics:sentient_rust", "morerelics:shieldweave_cape", "morerelics:slumbering_amulet", "morerelics:swiftedge", "morerelics:thermoseismic_heart", "morerelics:twin_fangs", "morerelics:tyrant_mask", "morerelics:vertebrax", "morerelics:weavers_spool", "morerelics:whims_of_fate", "morerelics:whispering_amulet", "morerelics:wonder_of_u"]
 
 [VertebraX]
 	#List of effects which can't be filtered/reduced by vertebrax.

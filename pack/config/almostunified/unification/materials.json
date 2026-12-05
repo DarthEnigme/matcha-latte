@@ -32,12 +32,30 @@
     "c:wires/{material}"
   ],
   "ignored_tags": [],
-  "ignored_items": [],
+  "ignored_items": [
+    "deeperdarker:gloomslate_copper_ore",
+    "deeperdarker:gloomslate_diamond_ore",
+    "deeperdarker:gloomslate_emerald_ore",
+    "deeperdarker:gloomslate_gold_ore",
+    "deeperdarker:gloomslate_iron_ore",
+    "deeperdarker:gloomslate_lapis_ore",
+    "deeperdarker:sculk_stone_copper_ore",
+    "deeperdarker:sculk_stone_diamond_ore",
+    "deeperdarker:sculk_stone_emerald_ore",
+    "deeperdarker:sculk_stone_gold_ore",
+    "deeperdarker:sculk_stone_iron_ore",
+    "deeperdarker:sculk_stone_lapis_ore",
+    "undergarden:depthrock_diamond_ore",
+    "undergarden:depthrock_gold_ore",
+    "undergarden:depthrock_iron_ore",
+    "undergarden:shiverstone_diamond_ore",
+    "undergarden:shiverstone_iron_ore"
+  ],
   "ignored_recipe_types": [
     "cucumber:shaped_tag"
   ],
   "ignored_recipe_ids": [],
   "recipe_viewer_hiding": true,
-  "loot_unification": false,
+  "loot_unification": true,
   "ignored_loot_tables": []
 }

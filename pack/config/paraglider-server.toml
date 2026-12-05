@@ -60,7 +60,7 @@ paragliderInTowersOfTheWild = "DEFAULT"
 	#attribute system; without modifying these limits, Heart Containers won't give you extra hearts beyond that.
 	# Default: 20
 	# Range: > 0
-	maxHeartContainers = 20
+	maxHeartContainers = 40
 	#Amount of stamina players start with. One full stamina wheel is equivalent to 1000 stamina.
 	# Default: 1000
 	# Range: > 0
@@ -68,7 +68,7 @@ paragliderInTowersOfTheWild = "DEFAULT"
 	#Maximum amount of Stamina Vessels one player can consume. Higher value = higher maximum stamina.
 	# Default: 10
 	# Range: > 0
-	maxStaminaVessels = 10
+	maxStaminaVessels = 20
 	#Stamina increase per vessel. One full stamina wheel is equivalent to 1000 stamina.
 	# Default: 200
 	# Range: > 0
